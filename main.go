@@ -3,7 +3,7 @@
 package main
 
 import (
-	"github.com/veraison/pocli/cmd"
+	"github.com/anta5010/pocli/cmd"
 )
 
 func main() {

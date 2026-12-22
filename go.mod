@@ -1,4 +1,4 @@
-module github.com/veraison/pocli
+module github.com/anta5010/pocli
 
 go 1.26.10
 
